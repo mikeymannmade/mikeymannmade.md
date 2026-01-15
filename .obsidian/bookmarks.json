@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1740284930310,
+      "path": "Home.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1740284970748,
+      "path": "About me.md"
+    },
+    {
+      "type": "folder",
+      "ctime": 1740285232820,
+      "path": "Lost Ideas"
+    },
+    {
+      "type": "folder",
+      "ctime": 1740284984995,
+      "path": "Projects"
+    },
+    {
+      "type": "folder",
+      "ctime": 1740291081751,
+      "path": "Projects/Mímisbrunnr"
+    },
+    {
+      "type": "folder",
+      "ctime": 1740285004801,
+      "path": "Stories"
+    },
+    {
+      "type": "file",
+      "ctime": 1740285034535,
+      "path": "Recommendations.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1740284956857,
+      "path": "README.md"
+    }
+  ]
+}

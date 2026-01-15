@@ -1,0 +1,5 @@
+/* Invert the whole Desmos iframe (graph + UI) */
+.markdown-reading-view .block-language-desmos-graph iframe,
+.markdown-source-view.mod-cm6 .block-language-desmos-graph iframe {
+  filter: invert(1) hue-rotate(180deg);
+}

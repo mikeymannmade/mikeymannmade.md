@@ -1,0 +1,6 @@
+{
+  "folder": "Diary",
+  "template": "Templates/Template-DailyNote",
+  "format": "YYYY-Q-MM-WW-DD-dddd",
+  "autorun": false
+}

@@ -1,0 +1,17 @@
+{
+  "frontmatterProperty": "last modified",
+  "createdDateProperty": "creation date",
+  "momentFormat": "dddd YYYY-MMM-DD HH:mm:ss",
+  "storeHistoryLog": true,
+  "historyNewestFirst": false,
+  "historyMaxItems": 5,
+  "excludedFolders": [
+    "Templates"
+  ],
+  "useKeyupEvents": false,
+  "onlyUpdateExisting": true,
+  "timeout": 10,
+  "excludeField": "exclude_modified_update",
+  "appendField": "append_modified_update",
+  "appendMaximumFrequency": "hour"
+}
